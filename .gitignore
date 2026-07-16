@@ -1,6 +1,8 @@
-# Archivo fuente pesado (209 MB) — supera el límite de 100 MB de GitHub.
-# La landing ya lo incluye renderizado en index.html.
+# Archivos fuente pesados (PDF del manual, mapa e imágenes originales).
+# La landing ya los incluye renderizados y embebidos en index.html.
 *.pdf
+INFO FINAL.jpg
+ChatGPT Image*.png
 
 # Sistema
 Thumbs.db
