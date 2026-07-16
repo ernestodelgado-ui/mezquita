@@ -19,8 +19,9 @@ Mezquita Sheikh Zayed: identidad visual, cromática, tipografía, sistema pictog
 
 ## Detalles técnicos
 
-- **Un único archivo** `index.html` autocontenido: fuentes e imágenes embebidas en base64,
-  funciona sin conexión y sin dependencias externas.
+- **`index.html` autocontenido**: fuentes e imágenes embebidas en base64, funciona sin conexión y
+  sin dependencias externas. El único archivo que lo acompaña es `favicon.ico`, de respaldo para
+  navegadores que no leen el favicon SVG embebido.
 - Diseño responsive (móvil, tablet y escritorio).
 - Tipografías Cinzel + Jost, animaciones al hacer scroll y visor tipo *lightbox*.
 
